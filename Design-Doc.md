@@ -5,3 +5,7 @@
 - OIIO's method naming contains both snake_case and camelCase names for functions/methods. Unless agreed by the OIIO project, use whichever format the function/method uses.
 - Functions/methods should have tests for the API itself. If a result in the OIIO bindings do not match what the C++ API would do, then that's a bug.
 - The public namespace in the Rust API should match the public namespace in the C++ API. For example, the ImageBuf namespace should be `oiio::ImageBuf` and not `oiio::imagebuf::ImageBuf`.
+- The documentation for the types, modules, and methods should at least contain the documentation for the corresponding parts. See https://doc.rust-lang.org/rustdoc/how-to-write-documentation.html for more information. Also,the documentation should contain the following:
+    - Tests (these should pass)
+    - Safety information
+- We may make some rustc and clippy lints deny instead of warn. For example, public documentation, missing safety docs, etc.
