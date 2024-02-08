@@ -1,5 +1,5 @@
 - As much as possible, the Rust API should match the C++ API. If there are any issues with wrapping a type or method, communicate this issue with the OIIO project team.
-- Anything that can return an error must do through via a `Result<T, E>`.
+- Anything that can return an error must do through via a `Result<T, E>`. `has_error`, `geterror`, and other error related methods should be ignored and use the result instead.
 - The Rust API should make use of traits in the Rust standard library where they make sense. For example, the `Clone` trait for copying `ImageBuf`s and etc.
 - Where ambiguous, use the Rust function/method name scheme (for example, `new_*` or `from_*` for constructors). See https://rust-lang.github.io/api-guidelines/naming.html
 - OIIO's method naming contains both snake_case and camelCase names for functions/methods. Unless agreed by the OIIO project, use whichever format the function/method uses.
