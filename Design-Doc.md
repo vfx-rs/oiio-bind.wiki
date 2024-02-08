@@ -7,5 +7,5 @@
 - The public namespace in the Rust API should match the public namespace in the C++ API. For example, the ImageBuf namespace should be `oiio::ImageBuf` and not `oiio::imagebuf::ImageBuf`.
 - The documentation for the types, modules, and methods should at least contain the documentation for the corresponding parts. See https://doc.rust-lang.org/rustdoc/how-to-write-documentation.html for more information. Also,the documentation should contain the following:
     - Tests (these should pass)
-    - Safety information
+    - Safety information (for unsafe functions and methods)
 - We may make some rustc and clippy lints deny instead of warn. For example, public documentation, missing safety docs, etc.
